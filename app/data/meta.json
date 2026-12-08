@@ -1,39 +1,39 @@
 {
-  "exported_at": "2026-12-04T21:29:25+00:00",
+  "exported_at": "2026-12-08T02:58:41+00:00",
   "row_counts": {
     "fct_bank_rate_decisions": 259,
-    "fct_yield_curve_daily": 6803,
+    "fct_yield_curve_daily": 6804,
     "fct_monthly_macro": 624,
     "fct_decision_market_reaction": 259
   },
   "series_latest": {
     "IUDBEDR": {
       "name": "bank_rate",
-      "latest": "2026-12-03"
+      "latest": "2026-12-04"
     },
     "IUDLNPY": {
       "name": "gilt_20y",
-      "latest": "2026-12-02"
+      "latest": "2026-12-03"
     },
     "IUDMNPY": {
       "name": "gilt_10y",
-      "latest": "2026-12-02"
+      "latest": "2026-12-03"
     },
     "IUDSNPY": {
       "name": "gilt_5y",
-      "latest": "2026-12-02"
+      "latest": "2026-12-03"
     },
     "IUDSOIA": {
       "name": "sonia",
-      "latest": "2026-12-02"
+      "latest": "2026-12-03"
     },
     "IUMB482": {
       "name": "mortgage_2y_90ltv",
-      "latest": "2026-10-31"
+      "latest": "2026-11-30"
     },
     "IUMBV34": {
       "name": "mortgage_2y_75ltv",
-      "latest": "2026-10-31"
+      "latest": "2026-11-30"
     },
     "LPMAUYN": {
       "name": "m4_outstanding",
@@ -45,11 +45,11 @@
     },
     "XUDLERS": {
       "name": "gbp_eur",
-      "latest": "2026-12-03"
+      "latest": "2026-12-04"
     },
     "XUDLUSS": {
       "name": "gbp_usd",
-      "latest": "2026-12-03"
+      "latest": "2026-12-04"
     }
   }
 }
